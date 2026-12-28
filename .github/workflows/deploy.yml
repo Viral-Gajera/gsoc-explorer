@@ -38,7 +38,8 @@ jobs:
         run: npm ci
 
       - name: Sync latest GSoC dataset
-        run: npm run sync-data || echo "Warning: upstream sync failed; falling back to bundled dataset"
+        run: |
+          npm run sync-data || echo "::warning::Upstream sync failed; falling back to bundled dataset"
 
       - name: Build static site
         env:
