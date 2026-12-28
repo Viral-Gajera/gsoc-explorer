@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "GSoC Query Explorer | Search 500+ Orgs & 11,000+ Projects",
+  title: "GSoC Explorer | Search 500+ Orgs & 11,000+ Projects",
   description:
     "Explore Google Summer of Code organizations and projects (2016–2025) with boolean logic, regex, field-scoped DSL queries, nested visual filters, year heatmaps, and CSV/JSON export.",
 };

@@ -1,4 +1,4 @@
-# GSoC Query Explorer
+# GSoC Explorer
 
 Static **Next.js + shadcn/ui** explorer for Google Summer of Code organizations & projects (2016–2025). Ready for zero-backend deployment on **GitHub Pages**.
 

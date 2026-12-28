@@ -477,7 +477,7 @@ export function GsocExplorer() {
             </div>
             <div className="min-w-0">
               <h1 className="truncate text-sm font-semibold tracking-tight sm:text-base">
-                GSoC Query Explorer
+                GSoC Explorer
               </h1>
               <p className="hidden truncate text-[11px] text-muted-foreground sm:block">
                 {meta

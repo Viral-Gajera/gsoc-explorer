@@ -1,4 +1,4 @@
-name: Deploy GSoC Query Explorer to GitHub Pages
+name: Deploy GSoC Explorer to GitHub Pages
 
 on:
   push:
