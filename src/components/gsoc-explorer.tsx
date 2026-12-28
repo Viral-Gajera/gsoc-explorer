@@ -691,8 +691,8 @@ export function GsocExplorer() {
                     </span>
                   )}
                 </div>
-                <div className="grid grid-cols-10 items-end gap-1 h-12">
-                  {meta.years.map((yr) => {
+                <div className="flex h-12 items-end gap-1 overflow-x-auto pb-0.5">
+                  {[...meta.years].reverse().map((yr) => {
                     const count = stats.yearCounts.get(yr) ?? 0;
                     const hPct = count > 0 ? Math.max(14, Math.round((count / maxYearOrgs) * 100)) : 4;
                     const selected = facets.years.includes(yr);
@@ -704,7 +704,7 @@ export function GsocExplorer() {
                         title={`${yr}: ${count} matching orgs`}
                         aria-label={`Toggle year ${yr} (${count} orgs)`}
                         aria-pressed={selected}
-                        className="group flex h-full flex-col items-center justify-end gap-0.5"
+                        className="group flex h-full min-w-[22px] flex-1 shrink-0 flex-col items-center justify-end gap-0.5"
                       >
                         <div
                           className={cn(
