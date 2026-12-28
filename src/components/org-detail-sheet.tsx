@@ -205,7 +205,7 @@ function OrgDetailBody({
                   <div className="mt-0.5 text-lg font-semibold tabular-nums">{org.stats.tp}</div>
                 </div>
                 <div className="rounded-lg border border-border bg-muted/30 p-2.5">
-                  <div className="text-[11px] text-muted-foreground">Avg / Year</div>
+                  <div className="text-[11px] text-muted-foreground">Avg Projects / Yr</div>
                   <div className="mt-0.5 text-lg font-semibold tabular-nums">{org.stats.ap}</div>
                 </div>
                 <div className="rounded-lg border border-border bg-muted/30 p-2.5">
