@@ -2,6 +2,10 @@
 
 Static **Next.js + shadcn/ui** explorer for Google Summer of Code organizations & projects (2016–present). Ready for zero-backend deployment on **GitHub Pages**.
 
+**Live Website:** [https://viral-gajera.github.io/gsoc-explorer/](https://viral-gajera.github.io/gsoc-explorer/)
+
+![GSoC Explorer UI](public/assets/image-1.png)
+
 ## Features
 
 - **Advanced Search Query** — Boolean logic (`AND`, `OR`, `NOT`, `&&`, `||`, `!`, `-term`), arbitrary parentheses, exact phrases, wildcards (`*`, `?`), regex literals (`/next\.?js/i`), field-scoped operators (`tech:`, `topic:`, `category:`, `name:`, `desc:`, `project:`, `title:`, `student:`, `url:`), numeric ranges (`year:2021..2026`, `years_count>=5`, `avg_projects<=4`, `streak>=3`, `hits>=5`), and presence flags (`has:ideas`, `has:guide`, `has:blog`, `has:code_url`).
