@@ -1,0 +1,1275 @@
+{
+  "updatedAt": "2026-12-28T16:28:29.617Z",
+  "totalOrgs": 504,
+  "totalProjects": 11040,
+  "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "categories": [
+    {
+      "name": "Artificial Intelligence",
+      "count": 2
+    },
+    {
+      "name": "Data",
+      "count": 47
+    },
+    {
+      "name": "Development tools",
+      "count": 5
+    },
+    {
+      "name": "End user applications",
+      "count": 68
+    },
+    {
+      "name": "Infrastructure and cloud",
+      "count": 19
+    },
+    {
+      "name": "Media",
+      "count": 28
+    },
+    {
+      "name": "Operating systems",
+      "count": 35
+    },
+    {
+      "name": "Other",
+      "count": 37
+    },
+    {
+      "name": "Programming languages",
+      "count": 89
+    },
+    {
+      "name": "Science and medicine",
+      "count": 117
+    },
+    {
+      "name": "Security",
+      "count": 19
+    },
+    {
+      "name": "Social and communication",
+      "count": 10
+    },
+    {
+      "name": "Web",
+      "count": 28
+    }
+  ],
+  "technologies": [
+    {
+      "name": "python",
+      "count": 277
+    },
+    {
+      "name": "javascript",
+      "count": 220
+    },
+    {
+      "name": "c++",
+      "count": 170
+    },
+    {
+      "name": "c",
+      "count": 167
+    },
+    {
+      "name": "java",
+      "count": 116
+    },
+    {
+      "name": "android",
+      "count": 52
+    },
+    {
+      "name": "rust",
+      "count": 47
+    },
+    {
+      "name": "react",
+      "count": 41
+    },
+    {
+      "name": "node.js",
+      "count": 40
+    },
+    {
+      "name": "golang",
+      "count": 37
+    },
+    {
+      "name": "html",
+      "count": 36
+    },
+    {
+      "name": "machine learning",
+      "count": 36
+    },
+    {
+      "name": "linux",
+      "count": 35
+    },
+    {
+      "name": "postgresql",
+      "count": 35
+    },
+    {
+      "name": "css",
+      "count": 33
+    },
+    {
+      "name": "mysql",
+      "count": 33
+    },
+    {
+      "name": "opengl",
+      "count": 32
+    },
+    {
+      "name": "php",
+      "count": 31
+    },
+    {
+      "name": "typescript",
+      "count": 31
+    },
+    {
+      "name": "go",
+      "count": 30
+    },
+    {
+      "name": "ruby",
+      "count": 28
+    },
+    {
+      "name": "docker",
+      "count": 27
+    },
+    {
+      "name": "qt",
+      "count": 27
+    },
+    {
+      "name": "django",
+      "count": 24
+    },
+    {
+      "name": "python 3",
+      "count": 22
+    },
+    {
+      "name": "git",
+      "count": 21
+    },
+    {
+      "name": "kubernetes",
+      "count": 21
+    },
+    {
+      "name": "tensorflow",
+      "count": 20
+    },
+    {
+      "name": "ios",
+      "count": 18
+    },
+    {
+      "name": "sql",
+      "count": 17
+    },
+    {
+      "name": "ruby on rails",
+      "count": 16
+    },
+    {
+      "name": "cmake",
+      "count": 15
+    },
+    {
+      "name": "perl",
+      "count": 15
+    },
+    {
+      "name": "lua",
+      "count": 14
+    },
+    {
+      "name": "reactjs",
+      "count": 14
+    },
+    {
+      "name": "ai",
+      "count": 13
+    },
+    {
+      "name": "angular",
+      "count": 13
+    },
+    {
+      "name": "kotlin",
+      "count": 13
+    },
+    {
+      "name": "llvm",
+      "count": 13
+    },
+    {
+      "name": "rest",
+      "count": 13
+    },
+    {
+      "name": "assembly",
+      "count": 12
+    },
+    {
+      "name": "c++11",
+      "count": 12
+    },
+    {
+      "name": "gtk",
+      "count": 12
+    },
+    {
+      "name": "pytorch",
+      "count": 12
+    },
+    {
+      "name": "github",
+      "count": 11
+    },
+    {
+      "name": "html5",
+      "count": 11
+    },
+    {
+      "name": "opencv",
+      "count": 11
+    },
+    {
+      "name": "web",
+      "count": 11
+    },
+    {
+      "name": "deep learning",
+      "count": 10
+    },
+    {
+      "name": "r",
+      "count": 10
+    },
+    {
+      "name": "ros",
+      "count": 10
+    },
+    {
+      "name": "scala",
+      "count": 10
+    },
+    {
+      "name": "shell script",
+      "count": 10
+    },
+    {
+      "name": "cython",
+      "count": 9
+    },
+    {
+      "name": "elasticsearch",
+      "count": 9
+    },
+    {
+      "name": "flutter",
+      "count": 9
+    },
+    {
+      "name": "jupyter",
+      "count": 9
+    },
+    {
+      "name": "mongodb",
+      "count": 9
+    },
+    {
+      "name": "numpy",
+      "count": 9
+    },
+    {
+      "name": "raspberry pi",
+      "count": 9
+    },
+    {
+      "name": "vulkan",
+      "count": 9
+    },
+    {
+      "name": "angularjs",
+      "count": 8
+    },
+    {
+      "name": "artificial intelligence",
+      "count": 8
+    },
+    {
+      "name": "cloud",
+      "count": 8
+    },
+    {
+      "name": "cuda",
+      "count": 8
+    },
+    {
+      "name": "jvm",
+      "count": 8
+    },
+    {
+      "name": "linux kernel",
+      "count": 8
+    },
+    {
+      "name": "shell",
+      "count": 8
+    },
+    {
+      "name": "web development",
+      "count": 8
+    },
+    {
+      "name": "xml",
+      "count": 8
+    },
+    {
+      "name": "arduino",
+      "count": 7
+    },
+    {
+      "name": "arm",
+      "count": 7
+    },
+    {
+      "name": "bash",
+      "count": 7
+    },
+    {
+      "name": "cpp",
+      "count": 7
+    },
+    {
+      "name": "fpga",
+      "count": 7
+    },
+    {
+      "name": "jquery",
+      "count": 7
+    },
+    {
+      "name": "networking",
+      "count": 7
+    },
+    {
+      "name": "swift",
+      "count": 7
+    },
+    {
+      "name": "vue.js",
+      "count": 7
+    },
+    {
+      "name": "asm",
+      "count": 6
+    },
+    {
+      "name": "c#",
+      "count": 6
+    },
+    {
+      "name": "c++17",
+      "count": 6
+    },
+    {
+      "name": "data analysis",
+      "count": 6
+    },
+    {
+      "name": "flask",
+      "count": 6
+    },
+    {
+      "name": "grpc",
+      "count": 6
+    },
+    {
+      "name": "haskell",
+      "count": 6
+    },
+    {
+      "name": "json",
+      "count": 6
+    },
+    {
+      "name": "julia",
+      "count": 6
+    },
+    {
+      "name": "kvm",
+      "count": 6
+    },
+    {
+      "name": "postgres",
+      "count": 6
+    },
+    {
+      "name": "qt5",
+      "count": 6
+    },
+    {
+      "name": "virtualization",
+      "count": 6
+    },
+    {
+      "name": "x86",
+      "count": 6
+    },
+    {
+      "name": "big data",
+      "count": 5
+    },
+    {
+      "name": "c++14",
+      "count": 5
+    },
+    {
+      "name": "computer vision",
+      "count": 5
+    },
+    {
+      "name": "d3",
+      "count": 5
+    },
+    {
+      "name": "data science",
+      "count": 5
+    },
+    {
+      "name": "ffmpeg",
+      "count": 5
+    },
+    {
+      "name": "gis",
+      "count": 5
+    },
+    {
+      "name": "gpu",
+      "count": 5
+    },
+    {
+      "name": "hadoop",
+      "count": 5
+    },
+    {
+      "name": "html5/css3",
+      "count": 5
+    },
+    {
+      "name": "lisp",
+      "count": 5
+    },
+    {
+      "name": "make",
+      "count": 5
+    },
+    {
+      "name": "opencl",
+      "count": 5
+    },
+    {
+      "name": "prometheus",
+      "count": 5
+    },
+    {
+      "name": "react native",
+      "count": 5
+    },
+    {
+      "name": "spring",
+      "count": 5
+    },
+    {
+      "name": "sqlite",
+      "count": 5
+    },
+    {
+      "name": "verilog",
+      "count": 5
+    },
+    {
+      "name": "webassembly",
+      "count": 5
+    },
+    {
+      "name": "webrtc",
+      "count": 5
+    },
+    {
+      "name": "xmpp",
+      "count": 5
+    },
+    {
+      "name": "ansible",
+      "count": 4
+    },
+    {
+      "name": "apache spark",
+      "count": 4
+    },
+    {
+      "name": "clang",
+      "count": 4
+    },
+    {
+      "name": "compiler",
+      "count": 4
+    },
+    {
+      "name": "databases",
+      "count": 4
+    },
+    {
+      "name": "distributed systems",
+      "count": 4
+    },
+    {
+      "name": "embedded",
+      "count": 4
+    },
+    {
+      "name": "erlang",
+      "count": 4
+    },
+    {
+      "name": "gradle",
+      "count": 4
+    },
+    {
+      "name": "grafana",
+      "count": 4
+    },
+    {
+      "name": "graphql",
+      "count": 4
+    },
+    {
+      "name": "gstreamer",
+      "count": 4
+    },
+    {
+      "name": "gtk+",
+      "count": 4
+    },
+    {
+      "name": "high performance computing",
+      "count": 4
+    },
+    {
+      "name": "javafx",
+      "count": 4
+    },
+    {
+      "name": "jenkins",
+      "count": 4
+    },
+    {
+      "name": "kernel",
+      "count": 4
+    },
+    {
+      "name": "medical imaging",
+      "count": 4
+    },
+    {
+      "name": "pandas",
+      "count": 4
+    },
+    {
+      "name": "posix",
+      "count": 4
+    },
+    {
+      "name": "qemu",
+      "count": 4
+    },
+    {
+      "name": "rdf",
+      "count": 4
+    },
+    {
+      "name": "risc-v",
+      "count": 4
+    },
+    {
+      "name": "scripting",
+      "count": 4
+    },
+    {
+      "name": "symfony",
+      "count": 4
+    },
+    {
+      "name": "unix",
+      "count": 4
+    },
+    {
+      "name": "vhdl",
+      "count": 4
+    },
+    {
+      "name": "vue",
+      "count": 4
+    },
+    {
+      "name": "wayland",
+      "count": 4
+    },
+    {
+      "name": "windows",
+      "count": 4
+    },
+    {
+      "name": "xen",
+      "count": 4
+    },
+    {
+      "name": ".net",
+      "count": 3
+    },
+    {
+      "name": "antlr",
+      "count": 3
+    },
+    {
+      "name": "api",
+      "count": 3
+    },
+    {
+      "name": "audio",
+      "count": 3
+    },
+    {
+      "name": "autotools",
+      "count": 3
+    }
+  ],
+  "topics": [
+    {
+      "name": "web",
+      "count": 90
+    },
+    {
+      "name": "machine learning",
+      "count": 65
+    },
+    {
+      "name": "cloud",
+      "count": 60
+    },
+    {
+      "name": "graphics",
+      "count": 41
+    },
+    {
+      "name": "ai",
+      "count": 32
+    },
+    {
+      "name": "education",
+      "count": 32
+    },
+    {
+      "name": "data science",
+      "count": 31
+    },
+    {
+      "name": "security",
+      "count": 31
+    },
+    {
+      "name": "programming languages",
+      "count": 29
+    },
+    {
+      "name": "compilers",
+      "count": 28
+    },
+    {
+      "name": "web development",
+      "count": 28
+    },
+    {
+      "name": "robotics",
+      "count": 25
+    },
+    {
+      "name": "mobile",
+      "count": 24
+    },
+    {
+      "name": "visualization",
+      "count": 24
+    },
+    {
+      "name": "data visualization",
+      "count": 22
+    },
+    {
+      "name": "networking",
+      "count": 22
+    },
+    {
+      "name": "science",
+      "count": 22
+    },
+    {
+      "name": "computer vision",
+      "count": 21
+    },
+    {
+      "name": "web applications",
+      "count": 21
+    },
+    {
+      "name": "artificial intelligence",
+      "count": 20
+    },
+    {
+      "name": "big data",
+      "count": 19
+    },
+    {
+      "name": "operating systems",
+      "count": 19
+    },
+    {
+      "name": "real time",
+      "count": 19
+    },
+    {
+      "name": "bioinformatics",
+      "count": 18
+    },
+    {
+      "name": "database",
+      "count": 17
+    },
+    {
+      "name": "simulation",
+      "count": 17
+    },
+    {
+      "name": "video",
+      "count": 17
+    },
+    {
+      "name": "deep learning",
+      "count": 16
+    },
+    {
+      "name": "virtualization",
+      "count": 16
+    },
+    {
+      "name": "databases",
+      "count": 15
+    },
+    {
+      "name": "developer tools",
+      "count": 15
+    },
+    {
+      "name": "kernel",
+      "count": 15
+    },
+    {
+      "name": "desktop",
+      "count": 14
+    },
+    {
+      "name": "hardware",
+      "count": 14
+    },
+    {
+      "name": "automation",
+      "count": 13
+    },
+    {
+      "name": "devops",
+      "count": 13
+    },
+    {
+      "name": "genomics",
+      "count": 13
+    },
+    {
+      "name": "natural language processing",
+      "count": 13
+    },
+    {
+      "name": "audio",
+      "count": 12
+    },
+    {
+      "name": "communication",
+      "count": 12
+    },
+    {
+      "name": "data",
+      "count": 12
+    },
+    {
+      "name": "embedded systems",
+      "count": 12
+    },
+    {
+      "name": "linux",
+      "count": 12
+    },
+    {
+      "name": "algorithms",
+      "count": 11
+    },
+    {
+      "name": "distributed systems",
+      "count": 11
+    },
+    {
+      "name": "iot",
+      "count": 11
+    },
+    {
+      "name": "mathematics",
+      "count": 11
+    },
+    {
+      "name": "operating system",
+      "count": 11
+    },
+    {
+      "name": "research",
+      "count": 11
+    },
+    {
+      "name": "scientific computing",
+      "count": 11
+    },
+    {
+      "name": "community",
+      "count": 10
+    },
+    {
+      "name": "monitoring",
+      "count": 10
+    },
+    {
+      "name": "real-time",
+      "count": 10
+    },
+    {
+      "name": "3d",
+      "count": 9
+    },
+    {
+      "name": "compiler",
+      "count": 9
+    },
+    {
+      "name": "cross-platform",
+      "count": 9
+    },
+    {
+      "name": "development tools",
+      "count": 9
+    },
+    {
+      "name": "games",
+      "count": 9
+    },
+    {
+      "name": "high performance computing",
+      "count": 9
+    },
+    {
+      "name": "media",
+      "count": 9
+    },
+    {
+      "name": "multimedia",
+      "count": 9
+    },
+    {
+      "name": "testing",
+      "count": 9
+    },
+    {
+      "name": "user interface",
+      "count": 9
+    },
+    {
+      "name": "web application",
+      "count": 9
+    },
+    {
+      "name": "AI/ML",
+      "count": 8
+    },
+    {
+      "name": "api",
+      "count": 8
+    },
+    {
+      "name": "collaboration",
+      "count": 8
+    },
+    {
+      "name": "communications",
+      "count": 8
+    },
+    {
+      "name": "data analysis",
+      "count": 8
+    },
+    {
+      "name": "drivers",
+      "count": 8
+    },
+    {
+      "name": "embedded",
+      "count": 8
+    },
+    {
+      "name": "gis",
+      "count": 8
+    },
+    {
+      "name": "health",
+      "count": 8
+    },
+    {
+      "name": "image processing",
+      "count": 8
+    },
+    {
+      "name": "open data",
+      "count": 8
+    },
+    {
+      "name": "open source",
+      "count": 8
+    },
+    {
+      "name": "physics",
+      "count": 8
+    },
+    {
+      "name": "programming languages and development tools",
+      "count": 8
+    },
+    {
+      "name": "scientific visualization",
+      "count": 8
+    },
+    {
+      "name": "2d/3d graphics",
+      "count": 7
+    },
+    {
+      "name": "astronomy",
+      "count": 7
+    },
+    {
+      "name": "biology",
+      "count": 7
+    },
+    {
+      "name": "containers",
+      "count": 7
+    },
+    {
+      "name": "data analytics",
+      "count": 7
+    },
+    {
+      "name": "functional programming",
+      "count": 7
+    },
+    {
+      "name": "kubernetes",
+      "count": 7
+    },
+    {
+      "name": "library",
+      "count": 7
+    },
+    {
+      "name": "nlp",
+      "count": 7
+    },
+    {
+      "name": "open science",
+      "count": 7
+    },
+    {
+      "name": "optimization",
+      "count": 7
+    },
+    {
+      "name": "package management",
+      "count": 7
+    },
+    {
+      "name": "privacy",
+      "count": 7
+    },
+    {
+      "name": "programming",
+      "count": 7
+    },
+    {
+      "name": "programming language",
+      "count": 7
+    },
+    {
+      "name": "programming tools",
+      "count": 7
+    },
+    {
+      "name": "python",
+      "count": 7
+    },
+    {
+      "name": "routing",
+      "count": 7
+    },
+    {
+      "name": "statistics",
+      "count": 7
+    },
+    {
+      "name": "streaming",
+      "count": 7
+    },
+    {
+      "name": "virtual reality",
+      "count": 7
+    },
+    {
+      "name": "vision",
+      "count": 7
+    },
+    {
+      "name": "web apps",
+      "count": 7
+    },
+    {
+      "name": "accessibility",
+      "count": 6
+    },
+    {
+      "name": "apis",
+      "count": 6
+    },
+    {
+      "name": "build tools",
+      "count": 6
+    },
+    {
+      "name": "chat",
+      "count": 6
+    },
+    {
+      "name": "cloud computing",
+      "count": 6
+    },
+    {
+      "name": "debugging",
+      "count": 6
+    },
+    {
+      "name": "engineering",
+      "count": 6
+    },
+    {
+      "name": "fpga",
+      "count": 6
+    },
+    {
+      "name": "instant messaging",
+      "count": 6
+    },
+    {
+      "name": "libraries",
+      "count": 6
+    },
+    {
+      "name": "maps",
+      "count": 6
+    },
+    {
+      "name": "music",
+      "count": 6
+    },
+    {
+      "name": "open hardware",
+      "count": 6
+    },
+    {
+      "name": "science and medicine",
+      "count": 6
+    },
+    {
+      "name": "storage",
+      "count": 6
+    },
+    {
+      "name": "tools",
+      "count": 6
+    },
+    {
+      "name": "ui",
+      "count": 6
+    },
+    {
+      "name": "video processing",
+      "count": 6
+    },
+    {
+      "name": "android",
+      "count": 5
+    },
+    {
+      "name": "civic tech",
+      "count": 5
+    },
+    {
+      "name": "cloud native",
+      "count": 5
+    },
+    {
+      "name": "computational biology",
+      "count": 5
+    },
+    {
+      "name": "concurrency",
+      "count": 5
+    },
+    {
+      "name": "data processing",
+      "count": 5
+    },
+    {
+      "name": "data visualisation",
+      "count": 5
+    },
+    {
+      "name": "data-science",
+      "count": 5
+    },
+    {
+      "name": "design",
+      "count": 5
+    },
+    {
+      "name": "digital signal processing",
+      "count": 5
+    },
+    {
+      "name": "encryption",
+      "count": 5
+    },
+    {
+      "name": "firmware",
+      "count": 5
+    },
+    {
+      "name": "framework",
+      "count": 5
+    },
+    {
+      "name": "geospatial",
+      "count": 5
+    },
+    {
+      "name": "high-performance computing",
+      "count": 5
+    },
+    {
+      "name": "ide",
+      "count": 5
+    },
+    {
+      "name": "infrastructure",
+      "count": 5
+    },
+    {
+      "name": "internet of things",
+      "count": 5
+    },
+    {
+      "name": "javascript",
+      "count": 5
+    },
+    {
+      "name": "messaging",
+      "count": 5
+    },
+    {
+      "name": "middleware",
+      "count": 5
+    },
+    {
+      "name": "network",
+      "count": 5
+    },
+    {
+      "name": "neuroscience",
+      "count": 5
+    },
+    {
+      "name": "nonprofit",
+      "count": 5
+    },
+    {
+      "name": "numerical computing",
+      "count": 5
+    },
+    {
+      "name": "package managers",
+      "count": 5
+    },
+    {
+      "name": "rendering",
+      "count": 5
+    },
+    {
+      "name": "search",
+      "count": 5
+    },
+    {
+      "name": "semantic web",
+      "count": 5
+    },
+    {
+      "name": "software defined radio",
+      "count": 5
+    }
+  ]
+}
