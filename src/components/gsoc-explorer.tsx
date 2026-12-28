@@ -642,7 +642,7 @@ export function GsocExplorer() {
               aria-label="Summary metrics"
               className="grid gap-3 rounded-xl border border-border bg-card p-3.5 shadow-xs sm:grid-cols-12"
             >
-              <div className="grid grid-cols-2 gap-3 sm:col-span-7 sm:grid-cols-4">
+              <div className="grid grid-cols-2 items-center pl-5 gap-3 sm:col-span-7 sm:grid-cols-4">
                 <div>
                   <div className="text-[11px] text-muted-foreground">Matching Orgs</div>
                   <div className="mt-0.5 text-xl font-bold tracking-tight tabular-nums">
