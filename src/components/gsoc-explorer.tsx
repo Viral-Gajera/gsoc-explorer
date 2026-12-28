@@ -7,6 +7,7 @@ import {
   FileJson,
   FileSpreadsheet,
   FolderGit2,
+  HelpCircle,
   LayoutGrid,
   ListFilter,
   SlidersHorizontal,
@@ -38,6 +39,7 @@ import {
 } from "@/components/ui/sheet";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
 import {
   exportCompactJson,
@@ -160,6 +162,46 @@ function countActiveFacets(f: FacetFilters, totalYears: number): number {
   if (f.bookmarkedOnly) n++;
   if (f.requireProjectMatch) n++;
   return n;
+}
+
+function MetricLabel({
+  label,
+  description,
+  formula,
+}: {
+  label: string;
+  description: string;
+  formula: string;
+}) {
+  return (
+    <div className="flex items-center gap-1 text-[11px] text-muted-foreground">
+      <span>{label}</span>
+      <Tooltip>
+        <TooltipTrigger
+          render={
+            <button
+              type="button"
+              aria-label={`About ${label}`}
+              className="inline-flex size-3.5 shrink-0 items-center justify-center rounded-full text-muted-foreground/75 transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+            />
+          }
+        >
+          <HelpCircle className="size-3" aria-hidden="true" />
+        </TooltipTrigger>
+        <TooltipContent
+          side="top"
+          sideOffset={6}
+          className="flex max-w-[260px] flex-col items-start gap-1.5 rounded-lg px-3 py-2.5 text-left leading-relaxed shadow-lg"
+        >
+          <span className="font-semibold">{label}</span>
+          <span className="text-[11px] opacity-90">{description}</span>
+          <code className="mt-0.5 block w-full whitespace-pre-line rounded bg-background/15 px-2 py-1 font-mono text-[10px] leading-snug">
+            {formula}
+          </code>
+        </TooltipContent>
+      </Tooltip>
+    </div>
+  );
 }
 
 export function GsocExplorer() {
@@ -644,7 +686,11 @@ export function GsocExplorer() {
             >
               <div className="grid grid-cols-2 items-center pl-5 gap-3 sm:col-span-7 sm:grid-cols-4">
                 <div>
-                  <div className="text-[11px] text-muted-foreground">Matching Orgs</div>
+                  <MetricLabel
+                    label="Matching Orgs"
+                    description="Organizations that pass your current search query and sidebar filters out of the full dataset."
+                    formula={`${results.length} matching / ${meta.totalOrgs} total orgs`}
+                  />
                   <div className="mt-0.5 text-xl font-bold tracking-tight tabular-nums">
                     {results.length}
                     <span className="ml-1 text-xs font-normal text-muted-foreground">
@@ -653,23 +699,55 @@ export function GsocExplorer() {
                   </div>
                 </div>
                 <div>
-                  <div className="text-[11px] text-muted-foreground">
-                    {hasTextQuery ? "Matched Projects" : "Scoped Projects"}
-                  </div>
+                  <MetricLabel
+                    label={hasTextQuery ? "Matched Projects" : "Scoped Projects"}
+                    description={
+                      hasTextQuery
+                        ? "Projects within matching orgs that directly match your text search."
+                        : "Total GSoC projects across matching orgs (limited to selected years, if any)."
+                    }
+                    formula={
+                      hasTextQuery
+                        ? `sum(matched projects per org) = ${stats.totalMatchedProjects.toLocaleString()}`
+                        : `sum(projects in scope per org) = ${stats.totalScopedProjects.toLocaleString()}`
+                    }
+                  />
                   <div className="mt-0.5 text-xl font-bold tracking-tight tabular-nums">
                     {(hasTextQuery ? stats.totalMatchedProjects : stats.totalScopedProjects).toLocaleString()}
                   </div>
                 </div>
                 <div>
-                  <div className="text-[11px] text-muted-foreground">
-                    {hasTextQuery ? "Total Hits" : "Avg Editions"}
-                  </div>
+                  <MetricLabel
+                    label={hasTextQuery ? "Total Hits" : "Avg Editions"}
+                    description={
+                      hasTextQuery
+                        ? "Total number of times your search terms matched across matching org names, tags, descriptions, and projects."
+                        : "Average number of GSoC years (editions) each matching organization has participated in."
+                    }
+                    formula={
+                      hasTextQuery
+                        ? `sum(keyword hits per org) = ${stats.totalHits.toLocaleString()}`
+                        : results.length > 0
+                          ? `sum(years per org) / orgs\n${results.reduce((s, r) => s + r.org.raw.stats.yc, 0).toLocaleString()} / ${results.length} = ${stats.avgYrs} yr`
+                          : "sum(years per org) / orgs = 0 yr"
+                    }
+                  />
                   <div className="mt-0.5 text-xl font-bold tracking-tight tabular-nums text-primary">
                     {hasTextQuery ? stats.totalHits.toLocaleString() : `${stats.avgYrs} yr`}
                   </div>
                 </div>
                 <div>
-                  <div className="text-[11px] text-muted-foreground">Avg Projects / Yr</div>
+                  <MetricLabel
+                    label="Avg Projects / Yr"
+                    description="Average of each matching org's yearly project count — a rough proxy for org size and acceptance volume."
+                    formula={
+                      results.length > 0
+                        ? `sum(org avg projects/yr) / orgs\n${results.reduce((s, r) => s + r.org.raw.stats.ap, 0).toFixed(1)} / ${results.length} = ${(
+                            results.reduce((s, r) => s + r.org.raw.stats.ap, 0) / results.length
+                          ).toFixed(1)}`
+                        : "sum(org avg projects/yr) / orgs = 0"
+                    }
+                  />
                   <div className="mt-0.5 text-xl font-bold tracking-tight tabular-nums">
                     {results.length > 0
                       ? (
