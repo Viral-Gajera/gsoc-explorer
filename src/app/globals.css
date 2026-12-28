@@ -133,13 +133,20 @@
 @layer base {
     * {
         @apply border-border outline-ring/50;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+    *::-webkit-scrollbar {
+        display: none;
+    }
+    [data-slot="scroll-area-scrollbar"] {
+        display: none;
     }
     body {
         @apply bg-background text-foreground;
     }
     html {
         @apply font-sans;
-        scrollbar-color: var(--border) transparent;
     }
     mark.search-hl {
         background-color: var(--highlight-bg);
