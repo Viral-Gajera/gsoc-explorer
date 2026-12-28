@@ -13,7 +13,7 @@ import {
 } from "@/components/ui/select";
 import { cn } from "@/lib/utils";
 import { RULE_FIELD_OPTIONS } from "@/lib/presets";
-import { groupToDsl } from "@/lib/query-engine";
+import { groupToQuery } from "@/lib/query-engine";
 import type {
   FilterRule,
   FilterRuleGroup,
@@ -25,7 +25,7 @@ import type {
 interface RuleBuilderProps {
   rootGroup: FilterRuleGroup;
   onChange: (next: FilterRuleGroup) => void;
-  onApplyToQuery: (dsl: string) => void;
+  onApplyToQuery: (query: string) => void;
 }
 
 let uid = 1;
@@ -325,7 +325,7 @@ function GroupEditor({ group, depth, onUpdate, onRemove }: GroupEditorProps) {
 }
 
 export function RuleBuilder({ rootGroup, onChange, onApplyToQuery }: RuleBuilderProps) {
-  const compiledDsl = React.useMemo(() => groupToDsl(rootGroup), [rootGroup]);
+  const compiledQuery = React.useMemo(() => groupToQuery(rootGroup), [rootGroup]);
 
   return (
     <div className="space-y-3 rounded-xl border border-border bg-card p-3.5 shadow-xs">
@@ -333,7 +333,7 @@ export function RuleBuilder({ rootGroup, onChange, onApplyToQuery }: RuleBuilder
         <div>
           <h2 className="text-sm font-semibold">Visual Nested Query Builder</h2>
           <p className="text-xs text-muted-foreground">
-            Compose arbitrarily deep AND / OR / NOT groups and compile straight into the DSL bar.
+            Compose arbitrarily deep AND / OR / NOT groups and compile straight into the query bar.
           </p>
         </div>
         <div className="flex items-center gap-2">
@@ -348,8 +348,8 @@ export function RuleBuilder({ rootGroup, onChange, onApplyToQuery }: RuleBuilder
           </Button>
           <Button
             size="sm"
-            disabled={!compiledDsl}
-            onClick={() => onApplyToQuery(compiledDsl)}
+            disabled={!compiledQuery}
+            onClick={() => onApplyToQuery(compiledQuery)}
           >
             Apply to Query Bar
             <ArrowRight className="size-3.5" />
@@ -361,10 +361,10 @@ export function RuleBuilder({ rootGroup, onChange, onApplyToQuery }: RuleBuilder
 
       <div className="flex flex-wrap items-center gap-2 rounded-lg border border-border/70 bg-muted/40 px-3 py-2">
         <span className="text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
-          Compiled DSL
+          Compiled Query
         </span>
         <code className="flex-1 break-all font-mono text-xs text-foreground">
-          {compiledDsl || "(add rules above)"}
+          {compiledQuery || "(add rules above)"}
         </code>
       </div>
     </div>

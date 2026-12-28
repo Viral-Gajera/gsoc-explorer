@@ -874,7 +874,7 @@ function countAllHitsInText(text: string, terms: string[], regexes: RegExp[]): n
 }
 
 // ---------------------------------------------------------------------------
-// Combined Facets + DSL Evaluator
+// Combined Facets + Query Evaluator
 // ---------------------------------------------------------------------------
 
 export function evaluateQuery(
@@ -961,7 +961,7 @@ export function evaluateQuery(
     if (s.tp < facets.minTotalProjects) continue;
     if (s.sk < facets.minStreak) continue;
 
-    // Scope projects by facet years (if mode is "any"/"all") or explicit year hints in DSL
+    // Scope projects by facet years (if mode is "any"/"all") or explicit year hints in query
     const effectiveYears: number[] =
       yearFilterSet && facets.yearMode !== "none"
         ? facets.years.filter((y) => org.yearSet.has(y))
@@ -972,7 +972,7 @@ export function evaluateQuery(
         ? effectiveYears.flatMap((y) => org.projectsByYear.get(y) ?? [])
         : org.allProjects;
 
-    // 8. Evaluate DSL AST
+    // 8. Evaluate query AST
     if (parsed.ast) {
       if (!evalAstOnOrg(parsed.ast, org, scopedProjects, effectiveYears)) continue;
     }
@@ -1007,7 +1007,7 @@ export function evaluateQuery(
 
       if (facets.requireProjectMatch && matchedProjects.length === 0) continue;
 
-      // Hits constraint from DSL (e.g. hits>=5)
+      // Hits constraint from query (e.g. hits>=5)
       if (parsed.hitsConstraint) {
         const hc = parsed.hitsConstraint;
         if (hc.rangeMax !== undefined) {
@@ -1053,7 +1053,7 @@ export function evaluateQuery(
 }
 
 // ---------------------------------------------------------------------------
-// Visual Rule Builder -> DSL Compiler
+// Visual Rule Builder -> Query Compiler
 // ---------------------------------------------------------------------------
 
 function quoteIfNeeded(val: string): string {
@@ -1065,7 +1065,7 @@ function quoteIfNeeded(val: string): string {
   return trimmed;
 }
 
-export function ruleToDsl(rule: FilterRule): string {
+export function ruleToQuery(rule: FilterRule): string {
   const v = rule.value.trim();
   if (!v) return "";
 
@@ -1079,10 +1079,10 @@ export function ruleToDsl(rule: FilterRule): string {
   return `${rule.field}${rule.op}${formattedVal}`;
 }
 
-export function groupToDsl(group: FilterRuleGroup, isRoot = true): string {
+export function groupToQuery(group: FilterRuleGroup, isRoot = true): string {
   const parts: string[] = [];
   for (const item of group.items) {
-    const expr = item.kind === "rule" ? ruleToDsl(item) : groupToDsl(item, false);
+    const expr = item.kind === "rule" ? ruleToQuery(item) : groupToQuery(item, false);
     if (expr) parts.push(expr);
   }
   if (parts.length === 0) return "";

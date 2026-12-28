@@ -99,7 +99,7 @@ export function QueryBar({
 
   return (
     <div className="space-y-3">
-      {/* Main DSL Editor Box */}
+      {/* Main Query Editor Box */}
       <div
         className={cn(
           "relative rounded-xl border bg-card shadow-xs transition-all",
@@ -116,12 +116,12 @@ export function QueryBar({
             )}
             aria-hidden="true"
           />
-          <label htmlFor="dsl-query-input" className="visually-hidden">
-            Advanced GSoC Query DSL
+          <label htmlFor="search-query-input" className="visually-hidden">
+            Advanced GSoC Search Query
           </label>
           <textarea
             ref={inputRef}
-            id="dsl-query-input"
+            id="search-query-input"
             value={query}
             onChange={(e) => onChange(e.target.value)}
             onKeyDown={(e) => {
@@ -138,7 +138,7 @@ export function QueryBar({
             enterKeyHint="search"
             aria-invalid={Boolean(parsed.error)}
             aria-describedby="query-status-msg"
-            placeholder='Try: (tech:react OR /next\.?js/i) AND year:2023..2026 NOT tech:c++'
+            placeholder="Try: (tech:react OR tech:nextjs) AND year:2023..2026 NOT tech:c++"
             className="w-full resize-none bg-transparent font-mono text-sm leading-6 text-foreground placeholder:text-muted-foreground/75 focus:outline-none"
           />
           <div className="flex shrink-0 items-center gap-1">

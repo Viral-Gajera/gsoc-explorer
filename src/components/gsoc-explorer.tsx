@@ -173,7 +173,7 @@ export function GsocExplorer() {
 
   const [query, setQuery] = React.useState(() => searchParams.get("q") ?? "");
   const [debouncedQuery, setDebouncedQuery] = React.useState(() => searchParams.get("q") ?? "");
-  const [activeTab, setActiveTab] = React.useState<"dsl" | "builder">("dsl");
+  const [activeTab, setActiveTab] = React.useState<"query" | "builder">("query");
   const [ruleGroup, setRuleGroup] = React.useState<FilterRuleGroup>(() => createInitialRuleGroup());
   const [facets, setFacets] = React.useState<FacetFilters>(() => parseInitialFacets(searchParams));
   const [viewMode, setViewMode] = React.useState<ViewMode>(() => parseInitialView(searchParams));
@@ -228,7 +228,7 @@ export function GsocExplorer() {
     };
   }, []);
 
-  // Debounce DSL query for snappy typing
+  // Debounce query for snappy typing
   React.useEffect(() => {
     const id = window.setTimeout(() => setDebouncedQuery(query), 110);
     return () => window.clearTimeout(id);
@@ -260,7 +260,7 @@ export function GsocExplorer() {
     const onKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
         e.preventDefault();
-        setActiveTab("dsl");
+        setActiveTab("query");
         window.setTimeout(() => queryInputRef.current?.focus(), 0);
         return;
       }
@@ -275,7 +275,7 @@ export function GsocExplorer() {
 
       if (e.key === "/") {
         e.preventDefault();
-        setActiveTab("dsl");
+        setActiveTab("query");
         window.setTimeout(() => queryInputRef.current?.focus(), 0);
       } else if (e.key === "1") {
         setViewMode("cards");
@@ -569,17 +569,17 @@ export function GsocExplorer() {
 
         {/* Main Content */}
         <main id="main-content" className="min-w-0 flex-1 space-y-4">
-          {/* Query Modes: DSL vs Visual Nested Builder */}
+          {/* Query Modes: Search Query vs Visual Nested Builder */}
           <Tabs
             value={activeTab}
-            onValueChange={(v) => setActiveTab(v === "builder" ? "builder" : "dsl")}
+            onValueChange={(v) => setActiveTab(v === "builder" ? "builder" : "query")}
             className="space-y-3"
           >
             <div className="flex flex-wrap items-center justify-between gap-2">
               <TabsList>
-                <TabsTrigger value="dsl" className="gap-1.5 text-xs">
+                <TabsTrigger value="query" className="gap-1.5 text-xs">
                   <Terminal className="size-3.5" />
-                  Query DSL
+                  Search Query
                 </TabsTrigger>
                 <TabsTrigger value="builder" className="gap-1.5 text-xs">
                   <Wand2 className="size-3.5" />
@@ -598,7 +598,7 @@ export function GsocExplorer() {
               )}
             </div>
 
-            <TabsContent value="dsl" className="mt-0">
+            <TabsContent value="query" className="mt-0">
               <QueryBar
                 query={query}
                 onChange={setQuery}
@@ -608,7 +608,7 @@ export function GsocExplorer() {
                 onSaveQuery={handleSaveQuery}
                 onLoadSaved={(sq) => {
                   setQuery(sq.query);
-                  setActiveTab("dsl");
+                  setActiveTab("query");
                 }}
                 onDeleteSaved={handleDeleteSaved}
                 onCopyShareLink={handleCopyShareLink}
@@ -621,9 +621,9 @@ export function GsocExplorer() {
               <RuleBuilder
                 rootGroup={ruleGroup}
                 onChange={setRuleGroup}
-                onApplyToQuery={(dsl) => {
-                  setQuery(dsl);
-                  setActiveTab("dsl");
+                onApplyToQuery={(nextQuery) => {
+                  setQuery(nextQuery);
+                  setActiveTab("query");
                 }}
               />
             </TabsContent>

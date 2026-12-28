@@ -4,7 +4,7 @@ Static **Next.js + shadcn/ui** explorer for Google Summer of Code organizations 
 
 ## Features
 
-- **Advanced Query DSL** — Boolean logic (`AND`, `OR`, `NOT`, `&&`, `||`, `!`, `-term`), arbitrary parentheses, exact phrases, wildcards (`*`, `?`), regex literals (`/next\.?js/i`), field-scoped operators (`tech:`, `topic:`, `category:`, `name:`, `desc:`, `project:`, `title:`, `student:`, `url:`), numeric ranges (`year:2021..2026`, `years_count>=5`, `avg_projects<=4`, `streak>=3`, `hits>=5`), and presence flags (`has:ideas`, `has:guide`, `has:blog`, `has:code_url`).
+- **Advanced Search Query** — Boolean logic (`AND`, `OR`, `NOT`, `&&`, `||`, `!`, `-term`), arbitrary parentheses, exact phrases, wildcards (`*`, `?`), regex literals (`/next\.?js/i`), field-scoped operators (`tech:`, `topic:`, `category:`, `name:`, `desc:`, `project:`, `title:`, `student:`, `url:`), numeric ranges (`year:2021..2026`, `years_count>=5`, `avg_projects<=4`, `streak>=3`, `hits>=5`), and presence flags (`has:ideas`, `has:guide`, `has:blog`, `has:code_url`).
 - **Visual Nested Rule Builder** — Build arbitrarily nested `ALL (AND)` / `ANY (OR)` / `NONE (NOT)` rule groups and compile directly into the query bar.
 - **Multi-Facet Sidebar** — Years (`any` / `all` / `none`), categories with live counts, searchable technologies & topics (`any` / `all`), participation & avg-projects-per-year sliders, resource flags, and bookmarks.
 - **3 Views + Detail Drawer** — Cards view (with per-year heatmap strips), sortable semantic table, flat matched-projects view, and slide-over org detail drawer with clickable year bar chart & highlighted project matches.
