@@ -59,7 +59,7 @@ export function OrgDetailSheet({
     <Sheet open={Boolean(result)} onOpenChange={(open) => !open && onClose()}>
       <SheetContent
         side="right"
-        className="w-full sm:max-w-2xl overflow-y-auto p-0 gap-0"
+        className="w-full data-[side=right]:w-full data-[side=right]:sm:max-w-2xl lg:data-[side=right]:max-w-2xl overflow-y-auto p-0 gap-0"
       >
         {result && (
           <OrgDetailBody
@@ -248,7 +248,7 @@ function OrgDetailBody({
                     </button>
                   )}
                 </div>
-                <div className="grid grid-cols-10 items-end gap-1.5 rounded-lg border border-border bg-muted/25 p-3 h-32">
+                <div className="flex h-32 items-end gap-1.5 overflow-x-auto rounded-lg border border-border bg-muted/25 p-3">
                   {allYears.map((yr) => {
                     const count = org.years[String(yr)]?.n ?? 0;
                     const heightPct = count > 0 ? Math.max(12, Math.round((count / maxProjectsInYear) * 100)) : 4;
@@ -260,7 +260,7 @@ function OrgDetailBody({
                         type="button"
                         disabled={count === 0}
                         onClick={() => setSelectedYear(isSelected ? "all" : yr)}
-                        className="group flex h-full flex-col items-center justify-end gap-1 disabled:opacity-40"
+                        className="group flex h-full min-w-[26px] flex-1 shrink-0 flex-col items-center justify-end gap-1 disabled:opacity-40"
                         aria-label={`${yr}: ${count} projects`}
                       >
                         <span className="text-[10px] font-mono text-muted-foreground tabular-nums">
