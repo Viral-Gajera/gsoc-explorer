@@ -4,7 +4,7 @@ export const QUERY_PRESETS: QueryPreset[] = [
   {
     id: "mern-modern",
     label: "MERN / Full-Stack JS",
-    description: "React, Node, MongoDB or Next.js orgs active in 2023–2025",
+    description: "React, Node, MongoDB or Next.js orgs active since 2023",
     badge: "Stack",
     query: '(tech:react OR tech:node* OR tech:mongodb OR /next\\.?js|mern/i) AND last_year>=2023',
   },
@@ -13,7 +13,7 @@ export const QUERY_PRESETS: QueryPreset[] = [
     label: "AI / ML + Python",
     description: "Python orgs working on ML, PyTorch, TensorFlow, or LLMs",
     badge: "AI",
-    query: 'tech:python AND (topic:/machine|deep|ai|nlp|llm/i OR /pytorch|tensorflow/i) AND year:2024..2025',
+    query: 'tech:python AND (topic:/machine|deep|ai|nlp|llm/i OR /pytorch|tensorflow/i) AND year>=2024',
   },
   {
     id: "low-comp-gems",
@@ -24,10 +24,10 @@ export const QUERY_PRESETS: QueryPreset[] = [
   },
   {
     id: "veterans",
-    label: "10-Year Veterans",
-    description: "Organizations that appeared in every single GSoC from 2016–2025",
+    label: "10+ Year Veterans",
+    description: "Organizations with 10+ consecutive GSoC editions since 2016",
     badge: "History",
-    query: "years_count=10 AND streak=10",
+    query: "years_count>=10 AND streak>=10",
   },
   {
     id: "cloud-devops",
@@ -53,7 +53,7 @@ export const QUERY_PRESETS: QueryPreset[] = [
   {
     id: "newcomers",
     label: "Recent Newcomers",
-    description: "Organizations that first joined GSoC in 2024 or 2025",
+    description: "Organizations that first joined GSoC in 2024 or later",
     badge: "New",
     query: "first_year>=2024 AND has:ideas",
   },
@@ -69,7 +69,7 @@ export const QUERY_PRESETS: QueryPreset[] = [
     label: "Regex: Dashboard/UI",
     description: "Orgs with 2+ project hits matching dashboard, editor, or UI",
     badge: "Regex",
-    query: "title:/\\b(dashboard|editor|canvas|ide|ui)\\b/i AND year:2024..2025",
+    query: "title:/\\b(dashboard|editor|canvas|ide|ui)\\b/i AND year>=2024",
   },
 ];
 
@@ -110,12 +110,12 @@ export const SYNTAX_REFERENCE: { group: string; examples: { syntax: string; desc
     group: "Numeric, Ranges & Presence",
     examples: [
       { syntax: "year:2024  /  year>=2022", desc: "Participated in year(s)" },
-      { syntax: "year:2021..2025", desc: "Participated in inclusive range" },
+      { syntax: "year:2021..2026", desc: "Participated in inclusive range" },
       { syntax: "years_count>=5", desc: "Total GSoC editions appeared" },
       { syntax: "projects>=20", desc: "Total projects count" },
       { syntax: "avg_projects<=4", desc: "Avg projects/yr (competition proxy)" },
       { syntax: "first_year>=2023", desc: "First GSoC year" },
-      { syntax: "last_year=2025", desc: "Most recent GSoC year" },
+      { syntax: "last_year=2026", desc: "Most recent GSoC year" },
       { syntax: "streak>=3", desc: "Consecutive active years" },
       { syntax: "hits>=5", desc: "Keyword hit count threshold" },
       { syntax: "has:ideas  /  has:guide", desc: "Also: blog, irc, twitter, email, code_url" },

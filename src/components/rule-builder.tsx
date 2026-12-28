@@ -86,7 +86,7 @@ function getPlaceholder(field: RuleField, op: RuleOperator): string {
   if (op === "regex") return "react|vue|svelte";
   switch (field) {
     case "year":
-      return "2024 or 2021..2025";
+      return "2026 or 2021..2026";
     case "years_count":
       return "5";
     case "avg_projects":

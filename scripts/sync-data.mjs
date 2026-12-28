@@ -185,6 +185,9 @@ function normalize(rawOrgs) {
 
 async function main() {
   const raw = await loadRawData();
+  if (!Array.isArray(raw) || raw.length === 0) {
+    throw new Error("Dataset payload is empty or invalid; aborting sync.");
+  }
   const { orgs, meta } = normalize(raw);
   fs.mkdirSync(OUT_DIR, { recursive: true });
   const orgsPath = path.join(OUT_DIR, "organizations.json");

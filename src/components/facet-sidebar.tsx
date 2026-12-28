@@ -197,14 +197,17 @@ export function FacetSidebar({
           <div className="flex items-center justify-between text-xs">
             <span>Years participated</span>
             <span className="font-mono text-muted-foreground tabular-nums">
-              {facets.yearsCountRange[0]}–{facets.yearsCountRange[1]} yrs
+              {facets.yearsCountRange[0]}–{Math.min(facets.yearsCountRange[1], meta.years.length)} yrs
             </span>
           </div>
           <Slider
             min={1}
             max={meta.years.length}
             step={1}
-            value={facets.yearsCountRange}
+            value={[
+              facets.yearsCountRange[0],
+              Math.min(facets.yearsCountRange[1], meta.years.length),
+            ]}
             onValueChange={(val) => {
               if (Array.isArray(val) && val.length === 2) {
                 onChange({ ...facets, yearsCountRange: [val[0], val[1]] });

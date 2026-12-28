@@ -3,6 +3,9 @@ name: Deploy GSoC Explorer to GitHub Pages
 on:
   push:
     branches: ["main"]
+  schedule:
+    # Weekly sync (Mondays at 06:00 UTC) so newly published GSoC data is picked up automatically
+    - cron: "0 6 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -33,6 +36,9 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Sync latest GSoC dataset
+        run: npm run sync-data || echo "Warning: upstream sync failed; falling back to bundled dataset"
 
       - name: Build static site
         env:

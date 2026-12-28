@@ -212,6 +212,10 @@ export function GsocExplorer() {
         if (!active) return;
         setOrgs(data.orgs);
         setMeta(data.meta);
+        setFacets((prev) => ({
+          ...prev,
+          yearsCountRange: [1, data.meta.years.length],
+        }));
         setLoading(false);
       })
       .catch((err) => {
@@ -377,7 +381,10 @@ export function GsocExplorer() {
     return results.find((r) => r.org.raw.name === selectedOrgName) ?? null;
   }, [results, selectedOrgName]);
 
-  const activeFacetCount = countActiveFacets(facets, meta?.years.length ?? 10);
+  const activeFacetCount = countActiveFacets(
+    facets,
+    meta?.years.length ?? facets.yearsCountRange[1]
+  );
 
   const handleSort = (field: SortField) => {
     if (sortField === field) {
@@ -439,7 +446,7 @@ export function GsocExplorer() {
   const resetAll = () => {
     setQuery("");
     setDebouncedQuery("");
-    setFacets(createDefaultFacets());
+    setFacets(createDefaultFacets(meta?.years.length));
     setSortField("hits");
     setSortDir("desc");
   };
@@ -459,7 +466,7 @@ export function GsocExplorer() {
       meta={meta}
       facets={facets}
       onChange={setFacets}
-      onReset={() => setFacets(createDefaultFacets())}
+      onReset={() => setFacets(createDefaultFacets(meta.years.length))}
       activeCount={activeFacetCount}
       bookmarkCount={bookmarks.size}
       availableCategoryCounts={stats.categoryCounts}

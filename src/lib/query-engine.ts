@@ -485,7 +485,7 @@ export function parseQuery(rawQuery: string): ParseResult {
       const numVal = Number(rawValue);
       if (!Number.isFinite(numVal)) {
         error = {
-          message: `Field "${field}" expects a number or range (e.g. ${field}:2024 or ${field}:2020..2025)`,
+          message: `Field "${field}" expects a number or range (e.g. ${field}:2026 or ${field}:2020..2026)`,
           pos: tok.start,
         };
         return null;
@@ -1151,9 +1151,7 @@ export function splitHighlight(text: string, rx: RegExp | null): HighlightSegmen
 // Default Facets & URL State Encoding
 // ---------------------------------------------------------------------------
 
-export function createDefaultFacets(minYear = 2016, maxYear = 2025): FacetFilters {
-  void minYear;
-  void maxYear;
+export function createDefaultFacets(totalYears = 11): FacetFilters {
   return {
     years: [],
     yearMode: "any",
@@ -1162,7 +1160,7 @@ export function createDefaultFacets(minYear = 2016, maxYear = 2025): FacetFilter
     techMode: "any",
     topics: [],
     topicMode: "any",
-    yearsCountRange: [1, 10],
+    yearsCountRange: [1, Math.max(1, totalYears)],
     avgProjectsRange: [0, 80],
     minTotalProjects: 0,
     minStreak: 0,

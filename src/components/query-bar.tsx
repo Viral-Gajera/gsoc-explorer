@@ -138,7 +138,7 @@ export function QueryBar({
             enterKeyHint="search"
             aria-invalid={Boolean(parsed.error)}
             aria-describedby="query-status-msg"
-            placeholder='Try: (tech:react OR /next\.?js/i) AND year:2023..2025 NOT tech:c++'
+            placeholder='Try: (tech:react OR /next\.?js/i) AND year:2023..2026 NOT tech:c++'
             className="w-full resize-none bg-transparent font-mono text-sm leading-6 text-foreground placeholder:text-muted-foreground/75 focus:outline-none"
           />
           <div className="flex shrink-0 items-center gap-1">
@@ -184,7 +184,7 @@ export function QueryBar({
                 <code className="font-mono text-foreground/80">( )</code>{" "}
                 <code className="font-mono text-foreground/80">/regex/i</code>{" "}
                 <code className="font-mono text-foreground/80">field:val</code>{" "}
-                <code className="font-mono text-foreground/80">year:2022..2025</code>
+                <code className="font-mono text-foreground/80">year:2022..2026</code>
               </span>
             )}
           </div>
