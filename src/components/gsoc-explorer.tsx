@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import {
   Download,
   FileJson,
@@ -163,7 +163,6 @@ function countActiveFacets(f: FacetFilters, totalYears: number): number {
 }
 
 export function GsocExplorer() {
-  const router = useRouter();
   const searchParams = useSearchParams();
   const queryInputRef = React.useRef<HTMLTextAreaElement | null>(null);
 
@@ -245,11 +244,12 @@ export function GsocExplorer() {
     if (sortDir !== "desc") params.set("dir", sortDir);
 
     const qs = params.toString();
-    const target = qs ? `?${qs}` : window.location.pathname;
-    if (window.location.search !== (qs ? `?${qs}` : "")) {
-      router.replace(target, { scroll: false });
+    const nextSearch = qs ? `?${qs}` : "";
+    if (window.location.search !== nextSearch) {
+      const target = `${window.location.pathname}${nextSearch}${window.location.hash}`;
+      window.history.replaceState(null, "", target);
     }
-  }, [debouncedQuery, facets, viewMode, sortField, sortDir, router]);
+  }, [debouncedQuery, facets, viewMode, sortField, sortDir]);
 
   // Keyboard shortcuts (Cmd/Ctrl+K or / to focus query bar)
   React.useEffect(() => {
