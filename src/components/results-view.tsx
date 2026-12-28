@@ -97,8 +97,14 @@ export function ResultsView({
             return (
               <Card
                 key={org.name}
+                onClick={(e) => {
+                  const target = e.target as HTMLElement | null;
+                  if (target?.closest("button, a")) return;
+                  if (window.getSelection()?.toString()) return;
+                  onSelectOrg(r);
+                }}
                 className={cn(
-                  "group relative flex h-full flex-col gap-3 p-4 transition-all hover:border-primary/45 hover:shadow-md",
+                  "group relative flex h-full cursor-pointer flex-col gap-3 p-4 transition-all hover:border-primary/45 hover:shadow-md",
                   idx >= 9 && "result-card-deferred"
                 )}
               >
